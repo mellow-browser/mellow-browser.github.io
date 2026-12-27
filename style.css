@@ -611,7 +611,7 @@ section {
   }
 
   .download {
-    flex-direction: column-reverse;
+    flex-direction: column;
     align-items: flex-start;
   }
 }
@@ -619,6 +619,14 @@ section {
 @media (max-width: 400px) {
   .site-header nav button::before {
     display: none;
+  }
+
+  .download > div {
+    max-width: 100%;
+  }
+
+  .download .button {
+    padding-inline: 14px;
   }
 }
 

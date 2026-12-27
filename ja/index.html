@@ -12,7 +12,7 @@
     <meta property="og:description" content="Mellow は Windows と Linux のためのミニマルなブラウザーです。最初の起動から広告とトラッカーをブロックします。アカウントもテレメトリーも AI もありません。">
     <meta property="og:locale" content="ja_JP">
     <meta property="og:url" content="https://mellow-browser.github.io/ja/">
-    <meta property="og:image" content="https://mellow-browser.github.io/img/podglad-ja.jpg">
+    <meta property="og:image" content="https://mellow-browser.github.io/img/preview-ja.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Mellow のロゴ、「でしゃばらないブラウザー」という言葉、花の咲いた木の絵を表示した Mellow のウィンドウ。">
@@ -29,13 +29,13 @@
     <link rel="alternate" hreflang="ja" href="https://mellow-browser.github.io/ja/">
     <link rel="alternate" hreflang="zh-Hans" href="https://mellow-browser.github.io/zh/">
     <link rel="alternate" hreflang="x-default" href="https://mellow-browser.github.io/">
-    <link rel="icon" href="../img/ikona.svg" type="image/svg+xml" data-asleep="../img/uspiona-karta.svg">
+    <link rel="icon" href="../img/icon.svg" type="image/svg+xml" data-asleep="../img/sleeping-tab.svg">
     <link rel="stylesheet" href="../style.css">
     <script src="../script.js" defer></script>
   </head>
   <body>
     <header class="site-header">
-      <a href="#top" aria-label="Mellow"><img class="on-light" src="../img/logo-na-jasne-tlo.svg" alt="" width="101" height="34"><img class="on-dark" src="../img/logo-na-ciemne-tlo.svg" alt="" width="101" height="34"></a>
+      <a href="#top" aria-label="Mellow"><img class="on-light" src="../img/logo-on-light.svg" alt="" width="101" height="34"><img class="on-dark" src="../img/logo-on-dark.svg" alt="" width="101" height="34"></a>
       <nav aria-label="ページメニュー">
         <a class="wide" href="#privacy">プライバシー</a>
         <a class="wide" href="#questions">質問</a>
@@ -53,33 +53,33 @@
           <a href="../zh/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
         </div>
       </nav>
-      <a class="button" href="https://github.com/thebiggestmatrix/mellow-releases/releases/download/v0.31.2/Mellow-Setup-0.31.2.exe">ダウンロード</a>
+      <a class="button" href="#download">ダウンロード</a>
     </header>
     <main id="top">
       <section class="hero">
         <h1>でしゃばらないブラウザー</h1>
         <div>
           <p>細いバーが 1 本。残りはすべてページです。Mellow は最初の起動から広告とトラッカーをブロックします。</p>
-          <a class="button" href="https://github.com/thebiggestmatrix/mellow-releases/releases/download/v0.31.2/Mellow-Setup-0.31.2.exe">ダウンロード</a>
+          <a class="button" href="#download">ダウンロード</a>
         </div>
         <div class="window">
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="../img/okno-en-dark-900.webp 900w, ../img/okno-en-dark.webp 1800w" sizes="(max-width: 640px) 600px, (max-width: 900px) 760px, 75vw">
-            <img src="../img/okno-en-light.webp" srcset="../img/okno-en-light-900.webp 900w, ../img/okno-en-light.webp 1800w" sizes="(max-width: 640px) 600px, (max-width: 900px) 760px, 75vw" width="1800" height="1035" alt="Mellow のウィンドウ。アドレスと 4 つのタブがある細いピンクのバーと、その下に花の咲いた木の絵のページ。" fetchpriority="high">
+            <source media="(prefers-color-scheme: dark)" srcset="../img/window-en-dark-900.webp 900w, ../img/window-en-dark.webp 1800w" sizes="(max-width: 640px) 600px, (max-width: 900px) 760px, 75vw">
+            <img src="../img/window-en-light.webp" srcset="../img/window-en-light-900.webp 900w, ../img/window-en-light.webp 1800w" sizes="(max-width: 640px) 600px, (max-width: 900px) 760px, 75vw" width="1800" height="1035" alt="Mellow のウィンドウ。アドレスと 4 つのタブがある細いピンクのバーと、その下に花の咲いた木の絵のページ。" fetchpriority="high">
           </picture>
         </div>
       </section>
       <section class="bar">
         <h2>高さ 44 ピクセルのバーにすべてを</h2>
         <p>アドレス、タブ、メニューが 1 行に収まります。実際の大きさはこのとおりです。</p>
-        <div class="strip" role="region" aria-label="実際の大きさの Mellow のバー" tabindex="0"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/pasek-en-dark.webp"><img src="../img/pasek-en-light.webp" width="1200" height="44" alt="Mellow のバー。矢印、再読み込み、星の付いたアドレス、4 つのタブ、メニュー。" loading="lazy"></picture></div>
+        <div class="strip" role="region" aria-label="実際の大きさの Mellow のバー" tabindex="0"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/bar-en-dark.webp"><img src="../img/bar-en-light.webp" width="1200" height="44" alt="Mellow のバー。矢印、再読み込み、星の付いたアドレス、4 つのタブ、メニュー。" loading="lazy"></picture></div>
       </section>
       <section class="desk">
         <h2>1 つのウィンドウに最大 4 ページ</h2>
         <p>Split View はページを並べて表示します。タブは名前付きのグループにまとめたり、別々のスペースに分けたり、横に移したりできます。</p>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="../img/podzial-en-dark-900.webp 900w, ../img/podzial-en-dark.webp 1800w" sizes="(max-width: 900px) 92vw, 85vw">
-          <img src="../img/podzial-en-light.webp" srcset="../img/podzial-en-light-900.webp 900w, ../img/podzial-en-light.webp 1800w" sizes="(max-width: 900px) 92vw, 85vw" width="1800" height="1035" alt="左側に Trip to Arles と Kitchen のグループのタブがあり、絵と列車の時刻表の 2 ページを並べた Mellow のウィンドウ。" loading="lazy">
+          <source media="(prefers-color-scheme: dark)" srcset="../img/split-en-dark-900.webp 900w, ../img/split-en-dark.webp 1800w" sizes="(max-width: 900px) 92vw, 85vw">
+          <img src="../img/split-en-light.webp" srcset="../img/split-en-light-900.webp 900w, ../img/split-en-light.webp 1800w" sizes="(max-width: 900px) 92vw, 85vw" width="1800" height="1035" alt="左側に Trip to Arles と Kitchen のグループのタブがあり、絵と列車の時刻表の 2 ページを並べた Mellow のウィンドウ。" loading="lazy">
         </picture>
       </section>
       <section class="privacy" id="privacy">
@@ -99,22 +99,22 @@
       <section class="faces">
         <h2>意味のある 3 つの顔</h2>
         <article class="private">
-          <img src="../img/tryb-prywatny.svg" alt="" width="72" height="72" loading="lazy">
+          <img src="../img/private-mode.svg" alt="" width="72" height="72" loading="lazy">
           <h3>プライベートウィンドウではウインク</h3>
           <p>履歴と Cookie がディスクに書き込まれることはありません。最後のプライベートウィンドウを閉じると消えます。</p>
-          <img class="shot" src="../img/prywatne-en.webp" width="960" height="900" alt="閉じると何が消えるかを説明する、暗い開始ページの Mellow のプライベートウィンドウ。" loading="lazy">
+          <img class="shot" src="../img/private-en.webp" width="960" height="900" alt="閉じると何が消えるかを説明する、暗い開始ページの Mellow のプライベートウィンドウ。" loading="lazy">
         </article>
         <article class="asleep">
-          <img src="../img/uspiona-karta.svg" alt="" width="72" height="72" loading="lazy">
+          <img src="../img/sleeping-tab.svg" alt="" width="72" height="72" loading="lazy">
           <h3>タブを使わないときは眠る</h3>
           <p>30 分使わなかったタブはメモリを空けます。クリックすると、履歴、フォーム、ページの位置もそのままに戻ります。</p>
-          <picture><source media="(prefers-color-scheme: dark)" srcset="../img/karty-en-dark.webp"><img class="shot" src="../img/karty-en-light.webp" width="684" height="66" alt="アクティブなタブの隣に、眠った顔の付いたスリープ中のタブが 2 つ。" loading="lazy"></picture>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="../img/tabs-en-dark.webp"><img class="shot" src="../img/tabs-en-light.webp" width="684" height="66" alt="アクティブなタブの隣に、眠った顔の付いたスリープ中のタブが 2 つ。" loading="lazy"></picture>
         </article>
         <article class="done">
-          <img src="../img/pobrano.svg" alt="" width="72" height="72" loading="lazy">
+          <img src="../img/downloaded.svg" alt="" width="72" height="72" loading="lazy">
           <h3>ファイルの準備ができると笑顔に</h3>
           <p>進み具合、速度、キャンセル、再試行は、バーのボタン 1 つにまとまっています。</p>
-          <picture><source media="(prefers-color-scheme: dark)" srcset="../img/pobieranie-en-dark.webp"><img class="shot" src="../img/pobieranie-en-light.webp" width="884" height="330" alt="ダウンロードの一覧。1 つは進行中、もう 1 つは完了し、笑顔が付いています。" loading="lazy"></picture>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="../img/downloads-en-dark.webp"><img class="shot" src="../img/downloads-en-light.webp" width="884" height="330" alt="ダウンロードの一覧。1 つは進行中、もう 1 つは完了し、笑顔が付いています。" loading="lazy"></picture>
         </article>
       </section>
       <section class="questions" id="questions">
@@ -162,8 +162,8 @@
           <a class="button" href="https://github.com/thebiggestmatrix/mellow-releases/releases/download/v0.31.2/Mellow-0.31.2-amd64.deb">Linux 版をダウンロード</a>
         </div>
         <div class="face">
-          <img class="calm" src="../img/ikona.svg" alt="" width="300" height="300" loading="lazy">
-          <img class="happy" src="../img/pobrano.svg" alt="" width="300" height="300" loading="lazy">
+          <img class="calm" src="../img/icon.svg" alt="" width="300" height="300" loading="lazy">
+          <img class="happy" src="../img/downloaded.svg" alt="" width="300" height="300" loading="lazy">
         </div>
       </section>
     </main>

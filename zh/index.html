@@ -12,7 +12,7 @@
     <meta property="og:description" content="Mellow 是适用于 Windows 和 Linux 的极简浏览器。从首次启动起就拦截广告和跟踪器。没有账号，没有遥测，没有 AI。">
     <meta property="og:locale" content="zh_CN">
     <meta property="og:url" content="https://mellow-browser.github.io/zh/">
-    <meta property="og:image" content="https://mellow-browser.github.io/img/podglad-zh.jpg">
+    <meta property="og:image" content="https://mellow-browser.github.io/img/preview-zh.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Mellow 标志、“一款不打扰你的浏览器”字样，以及显示着开花树木画作的 Mellow 窗口。">
@@ -29,13 +29,13 @@
     <link rel="alternate" hreflang="ja" href="https://mellow-browser.github.io/ja/">
     <link rel="alternate" hreflang="zh-Hans" href="https://mellow-browser.github.io/zh/">
     <link rel="alternate" hreflang="x-default" href="https://mellow-browser.github.io/">
-    <link rel="icon" href="../img/ikona.svg" type="image/svg+xml" data-asleep="../img/uspiona-karta.svg">
+    <link rel="icon" href="../img/icon.svg" type="image/svg+xml" data-asleep="../img/sleeping-tab.svg">
     <link rel="stylesheet" href="../style.css">
     <script src="../script.js" defer></script>
   </head>
   <body>
     <header class="site-header">
-      <a href="#top" aria-label="Mellow"><img class="on-light" src="../img/logo-na-jasne-tlo.svg" alt="" width="101" height="34"><img class="on-dark" src="../img/logo-na-ciemne-tlo.svg" alt="" width="101" height="34"></a>
+      <a href="#top" aria-label="Mellow"><img class="on-light" src="../img/logo-on-light.svg" alt="" width="101" height="34"><img class="on-dark" src="../img/logo-on-dark.svg" alt="" width="101" height="34"></a>
       <nav aria-label="页面菜单">
         <a class="wide" href="#privacy">隐私</a>
         <a class="wide" href="#questions">问题</a>
@@ -53,33 +53,33 @@
           <a href="index.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a>
         </div>
       </nav>
-      <a class="button" href="https://github.com/thebiggestmatrix/mellow-releases/releases/download/v0.31.2/Mellow-Setup-0.31.2.exe">下载</a>
+      <a class="button" href="#download">下载</a>
     </header>
     <main id="top">
       <section class="hero">
         <h1>一款不打扰你的浏览器</h1>
         <div>
           <p>一条窄栏，其余都留给页面。Mellow 从首次启动起就拦截广告和跟踪器。</p>
-          <a class="button" href="https://github.com/thebiggestmatrix/mellow-releases/releases/download/v0.31.2/Mellow-Setup-0.31.2.exe">下载</a>
+          <a class="button" href="#download">下载</a>
         </div>
         <div class="window">
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="../img/okno-en-dark-900.webp 900w, ../img/okno-en-dark.webp 1800w" sizes="(max-width: 640px) 600px, (max-width: 900px) 760px, 75vw">
-            <img src="../img/okno-en-light.webp" srcset="../img/okno-en-light-900.webp 900w, ../img/okno-en-light.webp 1800w" sizes="(max-width: 640px) 600px, (max-width: 900px) 760px, 75vw" width="1800" height="1035" alt="Mellow 窗口：带地址和四个标签页的粉色窄栏，下方是显示开花树木画作的页面。" fetchpriority="high">
+            <source media="(prefers-color-scheme: dark)" srcset="../img/window-en-dark-900.webp 900w, ../img/window-en-dark.webp 1800w" sizes="(max-width: 640px) 600px, (max-width: 900px) 760px, 75vw">
+            <img src="../img/window-en-light.webp" srcset="../img/window-en-light-900.webp 900w, ../img/window-en-light.webp 1800w" sizes="(max-width: 640px) 600px, (max-width: 900px) 760px, 75vw" width="1800" height="1035" alt="Mellow 窗口：带地址和四个标签页的粉色窄栏，下方是显示开花树木画作的页面。" fetchpriority="high">
           </picture>
         </div>
       </section>
       <section class="bar">
         <h2>一切都在 44 像素高的工具栏里</h2>
         <p>地址、标签页和菜单共用一行。这是它的实际大小：</p>
-        <div class="strip" role="region" aria-label="实际大小的 Mellow 工具栏" tabindex="0"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/pasek-en-dark.webp"><img src="../img/pasek-en-light.webp" width="1200" height="44" alt="Mellow 工具栏：箭头、重新加载、带星形按钮的地址、四个标签页和菜单。" loading="lazy"></picture></div>
+        <div class="strip" role="region" aria-label="实际大小的 Mellow 工具栏" tabindex="0"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/bar-en-dark.webp"><img src="../img/bar-en-light.webp" width="1200" height="44" alt="Mellow 工具栏：箭头、重新加载、带星形按钮的地址、四个标签页和菜单。" loading="lazy"></picture></div>
       </section>
       <section class="desk">
         <h2>一个窗口最多四个页面</h2>
         <p>Split View 可并排显示页面。标签页可以放进命名分组、分到不同空间，或移到侧边。</p>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="../img/podzial-en-dark-900.webp 900w, ../img/podzial-en-dark.webp 1800w" sizes="(max-width: 900px) 92vw, 85vw">
-          <img src="../img/podzial-en-light.webp" srcset="../img/podzial-en-light-900.webp 900w, ../img/podzial-en-light.webp 1800w" sizes="(max-width: 900px) 92vw, 85vw" width="1800" height="1035" alt="Mellow 窗口：左侧标签页分为 Trip to Arles 和 Kitchen 两组，并排显示两个页面：一幅画和一张火车时刻表。" loading="lazy">
+          <source media="(prefers-color-scheme: dark)" srcset="../img/split-en-dark-900.webp 900w, ../img/split-en-dark.webp 1800w" sizes="(max-width: 900px) 92vw, 85vw">
+          <img src="../img/split-en-light.webp" srcset="../img/split-en-light-900.webp 900w, ../img/split-en-light.webp 1800w" sizes="(max-width: 900px) 92vw, 85vw" width="1800" height="1035" alt="Mellow 窗口：左侧标签页分为 Trip to Arles 和 Kitchen 两组，并排显示两个页面：一幅画和一张火车时刻表。" loading="lazy">
         </picture>
       </section>
       <section class="privacy" id="privacy">
@@ -99,22 +99,22 @@
       <section class="faces">
         <h2>三张脸，各有含义</h2>
         <article class="private">
-          <img src="../img/tryb-prywatny.svg" alt="" width="72" height="72" loading="lazy">
+          <img src="../img/private-mode.svg" alt="" width="72" height="72" loading="lazy">
           <h3>在隐私窗口中眨眼</h3>
           <p>历史记录和 Cookie 从不写入磁盘。关闭最后一个隐私窗口后，它们就会消失。</p>
-          <img class="shot" src="../img/prywatne-en.webp" width="960" height="900" alt="Mellow 隐私窗口：深色起始页说明关闭后哪些内容会消失。" loading="lazy">
+          <img class="shot" src="../img/private-en.webp" width="960" height="900" alt="Mellow 隐私窗口：深色起始页说明关闭后哪些内容会消失。" loading="lazy">
         </article>
         <article class="asleep">
-          <img src="../img/uspiona-karta.svg" alt="" width="72" height="72" loading="lazy">
+          <img src="../img/sleeping-tab.svg" alt="" width="72" height="72" loading="lazy">
           <h3>不需要标签页时就睡觉</h3>
           <p>闲置半小时的标签页会释放内存。点击它，历史记录、表单和页面位置都会恢复。</p>
-          <picture><source media="(prefers-color-scheme: dark)" srcset="../img/karty-en-dark.webp"><img class="shot" src="../img/karty-en-light.webp" width="684" height="66" alt="活动标签页旁边有两个带睡脸的休眠标签页。" loading="lazy"></picture>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="../img/tabs-en-dark.webp"><img class="shot" src="../img/tabs-en-light.webp" width="684" height="66" alt="活动标签页旁边有两个带睡脸的休眠标签页。" loading="lazy"></picture>
         </article>
         <article class="done">
-          <img src="../img/pobrano.svg" alt="" width="72" height="72" loading="lazy">
+          <img src="../img/downloaded.svg" alt="" width="72" height="72" loading="lazy">
           <h3>文件就绪时微笑</h3>
           <p>进度、速度、取消和重试都在工具栏的一个按钮里。</p>
-          <picture><source media="(prefers-color-scheme: dark)" srcset="../img/pobieranie-en-dark.webp"><img class="shot" src="../img/pobieranie-en-light.webp" width="884" height="330" alt="下载列表：一个文件正在下载，另一个已完成，并带有笑脸。" loading="lazy"></picture>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="../img/downloads-en-dark.webp"><img class="shot" src="../img/downloads-en-light.webp" width="884" height="330" alt="下载列表：一个文件正在下载，另一个已完成，并带有笑脸。" loading="lazy"></picture>
         </article>
       </section>
       <section class="questions" id="questions">
@@ -162,8 +162,8 @@
           <a class="button" href="https://github.com/thebiggestmatrix/mellow-releases/releases/download/v0.31.2/Mellow-0.31.2-amd64.deb">下载 Linux 版</a>
         </div>
         <div class="face">
-          <img class="calm" src="../img/ikona.svg" alt="" width="300" height="300" loading="lazy">
-          <img class="happy" src="../img/pobrano.svg" alt="" width="300" height="300" loading="lazy">
+          <img class="calm" src="../img/icon.svg" alt="" width="300" height="300" loading="lazy">
+          <img class="happy" src="../img/downloaded.svg" alt="" width="300" height="300" loading="lazy">
         </div>
       </section>
     </main>
